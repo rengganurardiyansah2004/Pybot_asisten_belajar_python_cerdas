@@ -89,15 +89,15 @@ Berikut adalah beberapa tampilan antarmuka dan eksekusi sistem dari proyek PyBot
 
 ### 1. Tampilan Awal Aplikasi
 Tampilan awal saat aplikasi dijalankan, menampilkan status sistem aktif, referensi buku di sidebar, tombol hapus memori, dan sambutan awal chatbot.
-![Tampilan Awal](../screenshoot/tampilan_awal.png)
+![Tampilan Awal](screenshoot/tampilan_awal.png)
 
 ### 2. Eksekusi Perintah (RAG & Memory)
 Contoh eksekusi percakapan ketika pengguna menanyakan tentang pemrograman Python (RAG aktif dengan badge buku) dan sapaan biasa (badge LLM).
-![Eksekusi Perintah](../screenshoot/eksekusi_perintah.png)
+![Eksekusi Perintah](screenshoot/eksekusi_perintah.png)
 
 ### 3. Monitoring & Tracing LangSmith
 Dasbor LangSmith yang melacak alur eksekusi LangGraph secara real-time dari input pengguna, klasifikasi router, hingga output final.
-![Tampilan LangSmith](../screenshoot/tampilan_langsmith.png)
+![Tampilan LangSmith](screenshoot/tampilan_langsmith.png)
 
 ---
 
