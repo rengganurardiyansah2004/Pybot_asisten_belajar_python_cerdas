@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Database/vector store (jika ada)
+chroma_db/
+faiss_index/
+
+# Jupyter
+.ipynb_checkpoints/
